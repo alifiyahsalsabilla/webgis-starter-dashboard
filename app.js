@@ -37,7 +37,7 @@ warnaKategori: {
   'Badan air': '#64748B'
 },
 warnaLain: '#64748B'
-};
+},
 
 /* ===== B. KEADAAN ===== */
 const keadaan = {

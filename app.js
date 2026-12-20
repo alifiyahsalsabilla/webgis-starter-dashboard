@@ -30,13 +30,13 @@ const PENGATURAN = {
   zoomSaatDipilih: 10,
   radiusTerkecil: 4,    // piksel, untuk nilai 1
   radiusTerbesar: 26,   // piksel, untuk nilai terbesar pada data
-  // Warna tiap kategori. Kategori yang tidak terdaftar memakai warnaLain.
-warnaKategori: {
-  'Kabupaten': '#2878A5',
-  'Kota': '#F59E0B',
-  'Badan air': '#666666'
-},
-warnaLain: '#444444'
+  // Warna tiap kategori.
+  warnaKategori: {
+    'Kabupaten': '#2878A5',
+    'Kota': '#F59E0B',
+    'Badan air': '#666666'
+  },
+  warnaLain: '#444444'
 };
 
 /* ===== B. KEADAAN ===== */
